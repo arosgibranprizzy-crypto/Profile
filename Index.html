@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio - Aros Gibran Prizzy</title>
+  <style>
+    /* Reset */
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family: 'Segoe UI', sans-serif; line-height:1.6; background:#f9fafb; color:#333;}
+    a {text-decoration:none; color:inherit;}
+    
+    header {
+      background: linear-gradient(135deg, #4f46e5, #06b6d4);
+      color:#fff;
+      padding:2rem;
+      text-align:center;
+    }
+    header h1 {font-size:2rem; font-weight:700;}
+    header p {opacity:0.9; margin-top:0.3rem;}
+
+    nav {margin-top:1rem;}
+    nav a {margin:0 10px; font-weight:500; transition:0.3s;}
+    nav a:hover {text-decoration:underline;}
+
+    .container {max-width:1000px; margin:auto; padding:2rem;}
+
+    /* Hero */
+    .hero {
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:2rem;
+      align-items:center;
+    }
+    .hero img {
+      width:100%;
+      border-radius:15px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    }
+    .hero h2 {font-size:2rem; margin-bottom:1rem; color:#111;}
+    .hero p {margin-bottom:1.5rem;}
+
+    .btn {
+      display:inline-block; 
+      padding:10px 20px; 
+      border-radius:8px;
+      font-weight:500;
+      transition:0.3s;
+    }
+    .btn-primary {background:#4f46e5; color:#fff;}
+    .btn-primary:hover {background:#4338ca;}
+    .btn-outline {border:2px solid #4f46e5; color:#4f46e5;}
+    .btn-outline:hover {background:#eef2ff;}
+
+    /* Projects */
+    .projects {margin-top:3rem;}
+    .projects h3 {font-size:1.5rem; margin-bottom:1rem;}
+    .project-grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:1.5rem;
+    }
+    .card {
+      background:#fff;
+      padding:1rem;
+      border-radius:12px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+    .card:hover {transform:translateY(-5px);}
+    .card h4 {margin-bottom:0.5rem;}
+    .tags span {
+      display:inline-block;
+      font-size:0.8rem;
+      padding:2px 8px;
+      border:1px solid #ddd;
+      border-radius:20px;
+      margin-right:5px;
+    }
+
+    /* About */
+    .about {
+      margin-top:3rem;
+      background:#fff;
+      padding:2rem;
+      border-radius:12px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.05);
+    }
+    .about h3 {margin-bottom:1rem;}
+    .skills {margin-top:1rem; display:grid; grid-template-columns:repeat(2,1fr); gap:0.5rem;}
+    .skills li {list-style:circle inside; color:#4f46e5;}
+
+    /* Contact */
+    .contact {margin-top:3rem;}
+    .contact form {
+      background:#fff;
+      padding:1.5rem;
+      border-radius:12px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.05);
+    }
+    form input, form textarea {
+      width:100%; padding:10px; margin-bottom:1rem; border:1px solid #ccc; border-radius:8px;
+    }
+    form button {width:100%; padding:10px; border:none; border-radius:8px; background:#06b6d4; color:#fff; font-weight:600; cursor:pointer;}
+    form button:hover {background:#0891b2;}
+
+    footer {
+      margin-top:3rem; text-align:center; padding:1rem; font-size:0.9rem; color:#666;
+    }
+
+    @media(max-width:768px){
+      .hero {grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Aros Gibran Prizzy</h1>
+    <p>Mahasiswa Desain Komunikasi Visual</p>
+    <nav>
+      <a href="#projects">Proyek</a>
+      <a href="#about">Tentang</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <h2>Halo, saya Aros 👋</h2>
+        <p>Saya seorang mahasiswa Desain Komunikasi Visual yang senang merancang identitas visual, poster kreatif, dan antarmuka interaktif. Saya percaya visual yang kuat mampu menyampaikan pesan dengan efektif.</p>
+        <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+        <a href="#contact" class="btn btn-outline">Kontak Saya</a>
+      </div>
+      <img src="https://via.placeholder.com/450x300.png?text=Foto+Portofolio" alt="Aros Gibran Prizzy"/>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+      <h3>Beberapa Proyek</h3>
+      <div class="project-grid">
+        <div class="card">
+          <h4>Identitas Visual</h4>
+          <p>Desain logo dan panduan visual untuk brand lokal.</p>
+          <div class="tags"><span>Branding</span><span>Logo</span></div>
+        </div>
+        <div class="card">
+          <h4>Poster Sosial</h4>
+          <p>Poster kampanye sosial dengan tipografi kuat dan ilustrasi.</p>
+          <div class="tags"><span>Poster</span><span>Ilustrasi</span></div>
+        </div>
+        <div class="card">
+          <h4>UI Interaction</h4>
+          <p>Prototipe aplikasi dengan microinteraction untuk pengalaman pengguna.</p>
+          <div class="tags"><span>UI</span><span>Motion</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <h3>Tentang Saya</h3>
+      <p>Saya sedang menempuh studi di jurusan Desain Komunikasi Visual. Fokus saya adalah pembuatan identitas visual, poster, serta eksperimen interaksi mikro pada prototipe digital.</p>
+      <ul class="skills">
+        <li>Adobe Illustrator</li>
+        <li>Adobe Photoshop</li>
+        <li>Figma</li>
+        <li>Motion Design</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <h3>Kontak</h3>
+      <form>
+        <input type="text" placeholder="Nama Anda" required />
+        <input type="email" placeholder="Email Anda" required />
+        <textarea rows="5" placeholder="Pesan Anda..." required></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    © 2025 Aros Gibran Prizzy — Portofolio
+  </footer>
+</body>
+</html>
